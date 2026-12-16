@@ -461,3 +461,24 @@
   (`fig_forecast.png`, `fig_trend.png`, `validation_usbr.png` и др.).
 - Репозиторий `task1_water/` инициализирован локально (`git init`, ветка `main`);
   публикация на GitHub требует доступа/токена (см. следующий пункт).
+
+### 1.14. Публикация отчёта на GitHub (16.12.2026)
+
+- Создан публичный репозиторий **https://github.com/EdelWeiss228/american-falls-water-area**
+  (ветка `main`, описание: American Falls Reservoir — long-term water-area series from
+  Landsat 1984–2026, trend, seasonality, stationarity, forecast).
+- Локальный git в `task1_water/`: `git init -b main`, первый коммит `0f0313c`
+  («American Falls Reservoir: long-term water-area series, analysis and forecast
+  (1984–2026)», 217 файлов), `git remote add origin`, `git push -u origin main` по HTTPS
+  (credential helper osxkeychain). Ветка `main` отслеживает `origin/main`.
+- В репозиторий вошли: `README.md` (отчёт), `docs/` (журнал, методика, валидация,
+  результаты, выбор объекта, покрытие кандидатов), `src/` (8 скриптов), `scripts/`
+  (запуск прогонов и исследовательские скрипты), `data/derived/*.csv` (сцены, месячные
+  и годовые ряды, валидация, модель, бэктест, прогноз), `figures/` (PNG/PDF), `logs/`
+  (логи и манифесты), `requirements.txt`, `AGENTS.md`, `.gitignore`.
+- Исключены из git: `.venv/`, `data/raw/`, `data/derived/masks/`, `__pycache__/`,
+  `logs/*.nohup` (локальные кэши/промежуточные файлы; восстанавливаются скриптами).
+- Проверка: все относительные ссылки в `README.md` и `docs/*.md` существуют
+  (27 ссылок в README, 3 в methodology, 6 в results, 3 в validation — 0 битых);
+  итоговые числа и рисунки сверены с CSV и логами; GitHub-репозиторий доступен.
+- Запись 1.14 и финальная версия журнала добавлены в репозиторий вторым коммитом.
