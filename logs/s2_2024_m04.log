@@ -1,0 +1,8 @@
+2026-12-16 20:50:37,800 INFO site=american_falls aoi=(-112.941081, 42.733254, -112.551556, 43.090083)
+2026-12-16 20:50:37,804 INFO s2 grid: res=20m 1631x2014 bounds=(341100.6, 4732360.9, 373719.1, 4772647.0) zone=655785 px (262.3 km2), min_valid=0.95
+2026-12-16 20:50:40,735 INFO s2 2024-04: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:51:05,964 INFO skip cloudy aoi=0.87 S2A_MSIL2A_20240404T181911_R127_T12TUN_20240405T021106
+2026-12-16 20:51:29,825 INFO s2 2024-04-09 area=198.75 km2 second=1.86 cloud=0.02 valid=0.98 (23.9s)
+2026-12-16 20:51:55,933 INFO s2 2024-04-14 area=193.89 km2 second=1.88 cloud=0.05 valid=0.95 (26.1s)
+2026-12-16 20:52:23,077 INFO skip cloudy aoi=0.43 S2A_MSIL2A_20240424T181921_R127_T12TUN_20240425T022134
+2026-12-16 20:52:23,626 INFO done in 104.3s: 2 scenes, 1 monthly rows -> /home/georgiy/Documents/sputnik/data/derived/scenes_s2_2024_m04.csv

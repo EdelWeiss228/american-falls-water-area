@@ -1,0 +1,7 @@
+done year 2015 elapsed 27.4
+done year 2016 elapsed 61.9
+done year 2017 elapsed 102.6
+done year 2018 elapsed 138.4
+done year 2019 elapsed 176.2
+done year 2020 elapsed 216.8
+done year 2021 elapsed 256.0

@@ -1,0 +1,193 @@
+2026-12-16 19:59:55,149 INFO site=american_falls aoi=(-112.941081, 42.733254, -112.551556, 43.090083)
+2026-12-16 19:59:55,155 INFO landsat grid: res=30m 1087x1343 bounds=(341100.6, 4732360.9, 373719.1, 4772647.0) zone=291484 px (262.3 km2), min_valid=0.95
+2026-12-16 19:59:58,076 INFO landsat 2005-01: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:00:08,309 INFO skip cloudy aoi=1.00 LT05_L2SP_039030_20050101_02_T1
+2026-12-16 20:00:18,226 INFO skip cloudy aoi=1.00 LE07_L2SP_039030_20050109_02_T1
+2026-12-16 20:00:25,742 INFO skip cloudy aoi=0.98 LT05_L2SP_039030_20050117_02_T1
+2026-12-16 20:00:34,136 INFO skip cloudy aoi=1.00 LE07_L2SP_039030_20050125_02_T1
+2026-12-16 20:00:35,077 INFO landsat 2005-02: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:00:40,404 INFO skip cloudy aoi=1.00 LT05_L2SP_039030_20050202_02_T1
+2026-12-16 20:00:49,857 INFO skip cloudy aoi=0.91 LE07_L2SP_039030_20050210_02_T1
+2026-12-16 20:00:55,008 INFO skip cloudy aoi=1.00 LT05_L2SP_039030_20050218_02_T1
+2026-12-16 20:01:04,323 INFO skip cloudy aoi=0.61 LE07_L2SP_039030_20050226_02_T1
+2026-12-16 20:01:05,049 INFO landsat 2005-03: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:01:15,371 INFO skip cloudy aoi=0.85 LT05_L2SP_039030_20050306_02_T1
+2026-12-16 20:01:23,763 INFO skip zone valid=0.83 snow=0.15 cloud=0.02 LE07_L2SP_039030_20050314_02_T1
+2026-12-16 20:01:33,051 INFO skip cloudy aoi=0.69 LE07_L2SP_039030_20050330_02_T1
+2026-12-16 20:01:33,723 INFO landsat 2005-04: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:01:42,652 INFO landsat 2005-04-15 area=168.25 km2 second=4.38 cloud=0.07 valid=0.93 (8.9s)
+2026-12-16 20:01:43,358 INFO landsat 2005-05: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:01:54,300 INFO landsat 2005-05-01 area=180.68 km2 second=4.44 cloud=0.05 valid=0.95 (10.9s)
+2026-12-16 20:02:03,435 INFO skip cloudy aoi=0.58 LE07_L2SP_039030_20050517_02_T1
+2026-12-16 20:02:12,627 INFO landsat 2005-05-25 area=207.24 km2 second=1.82 cloud=0.00 valid=1.00 (9.2s)
+2026-12-16 20:02:13,460 INFO landsat 2005-06: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:02:23,224 INFO skip zone valid=0.78 snow=0.00 cloud=0.22 LE07_L2SP_039030_20050602_02_T1
+2026-12-16 20:02:36,783 INFO landsat 2005-06-10 area=205.27 km2 second=1.79 cloud=0.01 valid=0.99 (13.6s)
+2026-12-16 20:02:46,596 INFO landsat 2005-06-18 area=167.67 km2 second=4.10 cloud=0.05 valid=0.95 (9.8s)
+2026-12-16 20:02:56,400 INFO landsat 2005-06-26 area=202.27 km2 second=1.92 cloud=0.01 valid=0.99 (9.8s)
+2026-12-16 20:02:57,282 INFO landsat 2005-07: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:03:09,876 INFO landsat 2005-07-04 area=160.16 km2 second=4.37 cloud=0.05 valid=0.95 (12.6s)
+2026-12-16 20:03:21,207 INFO landsat 2005-07-12 area=184.04 km2 second=1.65 cloud=0.00 valid=1.00 (11.3s)
+2026-12-16 20:03:30,742 INFO landsat 2005-07-20 area=155.35 km2 second=4.38 cloud=0.05 valid=0.95 (9.5s)
+2026-12-16 20:03:40,850 INFO landsat 2005-07-28 area=158.36 km2 second=1.81 cloud=0.00 valid=1.00 (10.1s)
+2026-12-16 20:03:41,626 INFO landsat 2005-08: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:03:51,241 INFO skip zone valid=0.78 snow=0.00 cloud=0.22 LE07_L2SP_039030_20050805_02_T1
+2026-12-16 20:03:59,816 INFO landsat 2005-08-13 area=129.62 km2 second=1.85 cloud=0.00 valid=1.00 (8.6s)
+2026-12-16 20:04:08,977 INFO landsat 2005-08-21 area=108.12 km2 second=2.68 cloud=0.06 valid=0.94 (9.2s)
+2026-12-16 20:04:18,872 INFO landsat 2005-08-29 area=106.14 km2 second=1.84 cloud=0.00 valid=1.00 (9.9s)
+2026-12-16 20:04:19,637 INFO landsat 2005-09: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:04:30,026 INFO skip zone valid=0.95 snow=0.00 cloud=0.05 LE07_L2SP_039030_20050906_02_T1
+2026-12-16 20:04:38,637 INFO landsat 2005-09-14 area=84.56 km2 second=1.95 cloud=0.00 valid=1.00 (8.6s)
+2026-12-16 20:04:47,553 INFO landsat 2005-09-22 area=70.00 km2 second=3.53 cloud=0.05 valid=0.95 (8.9s)
+2026-12-16 20:04:56,362 INFO landsat 2005-09-30 area=78.54 km2 second=1.95 cloud=0.00 valid=1.00 (8.8s)
+2026-12-16 20:04:57,735 INFO landsat 2005-10: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:05:09,057 INFO landsat 2005-10-24 area=64.56 km2 second=3.96 cloud=0.05 valid=0.95 (11.3s)
+2026-12-16 20:05:10,131 INFO landsat 2005-11: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:05:20,446 INFO skip cloudy aoi=0.62 LT05_L2SP_039030_20051101_02_T1
+2026-12-16 20:05:31,046 INFO landsat 2005-11-09 area=85.96 km2 second=3.89 cloud=0.05 valid=0.95 (10.6s)
+2026-12-16 20:05:38,906 INFO landsat 2005-11-17 area=118.08 km2 second=0.75 cloud=0.00 valid=1.00 (7.9s)
+2026-12-16 20:05:39,478 INFO landsat 2005-12: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:05:47,992 INFO skip cloudy aoi=0.95 LE07_L2SP_039030_20051211_02_T1
+2026-12-16 20:05:48,730 INFO landsat 2006-01: 2 scenes (STAC, path/tile filtered)
+2026-12-16 20:05:58,114 INFO skip zone valid=0.90 snow=0.03 cloud=0.07 LE07_L2SP_039030_20060112_02_T1
+2026-12-16 20:06:04,777 INFO skip cloudy aoi=0.99 LT05_L2SP_039030_20060120_02_T1
+2026-12-16 20:06:05,464 INFO landsat 2006-02: 2 scenes (STAC, path/tile filtered)
+2026-12-16 20:06:14,465 INFO skip cloudy aoi=0.83 LT05_L2SP_039030_20060205_02_T1
+2026-12-16 20:06:23,768 INFO skip zone valid=0.69 snow=0.29 cloud=0.02 LE07_L2SP_039030_20060213_02_T1
+2026-12-16 20:06:24,440 INFO landsat 2006-03: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:06:34,622 INFO skip zone valid=0.94 snow=0.04 cloud=0.03 LE07_L2SP_039030_20060301_02_T1
+2026-12-16 20:06:42,662 INFO skip cloudy aoi=0.84 LT05_L2SP_039030_20060309_02_T1
+2026-12-16 20:06:51,423 INFO skip cloudy aoi=0.78 LE07_L2SP_039030_20060317_02_T1
+2026-12-16 20:06:52,207 INFO landsat 2006-04: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:07:04,769 INFO skip zone valid=0.91 snow=0.00 cloud=0.09 LE07_L2SP_039030_20060402_02_T1
+2026-12-16 20:07:14,495 INFO skip cloudy aoi=0.65 LT05_L2SP_039030_20060410_02_T1
+2026-12-16 20:07:27,886 INFO skip cloudy aoi=0.63 LE07_L2SP_039030_20060418_02_T1
+2026-12-16 20:07:38,732 INFO skip zone valid=0.59 snow=0.00 cloud=0.41 LT05_L2SP_039030_20060426_02_T1
+2026-12-16 20:07:39,505 INFO landsat 2006-05: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:07:48,298 INFO skip cloudy aoi=0.95 LE07_L2SP_039030_20060504_02_T1
+2026-12-16 20:07:58,784 INFO landsat 2006-05-12 area=211.25 km2 second=1.70 cloud=0.00 valid=1.00 (10.5s)
+2026-12-16 20:08:09,589 INFO skip cloudy aoi=0.84 LE07_L2SP_039030_20060520_02_T1
+2026-12-16 20:08:10,402 INFO landsat 2006-06: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:08:19,330 INFO landsat 2006-06-05 area=196.75 km2 second=2.37 cloud=0.05 valid=0.95 (8.9s)
+2026-12-16 20:08:28,803 INFO landsat 2006-06-13 area=202.55 km2 second=1.66 cloud=0.00 valid=1.00 (9.5s)
+2026-12-16 20:08:39,127 INFO landsat 2006-06-21 area=199.15 km2 second=2.12 cloud=0.05 valid=0.95 (10.3s)
+2026-12-16 20:08:47,780 INFO skip cloudy aoi=0.89 LT05_L2SP_039030_20060629_02_T1
+2026-12-16 20:08:48,551 INFO landsat 2006-07: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:08:56,428 INFO landsat 2006-07-07 area=180.03 km2 second=4.48 cloud=0.05 valid=0.95 (7.9s)
+2026-12-16 20:09:07,777 INFO landsat 2006-07-15 area=187.69 km2 second=1.81 cloud=0.00 valid=1.00 (11.3s)
+2026-12-16 20:09:18,843 INFO skip zone valid=0.88 snow=0.00 cloud=0.12 LE07_L2SP_039030_20060723_02_T1
+2026-12-16 20:09:19,745 INFO landsat 2006-08: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:09:29,111 INFO landsat 2006-08-08 area=129.89 km2 second=4.27 cloud=0.05 valid=0.95 (9.4s)
+2026-12-16 20:09:36,625 INFO landsat 2006-08-16 area=131.21 km2 second=1.94 cloud=0.01 valid=0.99 (7.5s)
+2026-12-16 20:09:46,178 INFO landsat 2006-08-24 area=109.90 km2 second=2.73 cloud=0.05 valid=0.95 (9.6s)
+2026-12-16 20:09:47,919 INFO landsat 2006-09: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:09:57,811 INFO landsat 2006-09-01 area=107.58 km2 second=1.96 cloud=0.01 valid=0.99 (9.9s)
+2026-12-16 20:10:07,772 INFO skip cloudy aoi=0.53 LE07_L2SP_039030_20060909_02_T1
+2026-12-16 20:10:19,873 INFO landsat 2006-09-17 area=96.56 km2 second=2.05 cloud=0.12 valid=0.88 (12.1s)
+2026-12-16 20:10:28,394 INFO landsat 2006-09-25 area=87.65 km2 second=1.89 cloud=0.05 valid=0.95 (8.5s)
+2026-12-16 20:10:29,107 INFO landsat 2006-10: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:10:37,416 INFO landsat 2006-10-03 area=93.67 km2 second=2.02 cloud=0.00 valid=1.00 (8.3s)
+2026-12-16 20:10:48,974 INFO landsat 2006-10-11 area=62.62 km2 second=3.71 cloud=0.06 valid=0.94 (11.6s)
+2026-12-16 20:10:59,646 INFO skip cloudy aoi=0.84 LT05_L2SP_039030_20061019_02_T1
+2026-12-16 20:11:09,917 INFO skip zone valid=0.52 snow=0.01 cloud=0.46 LE07_L2SP_039030_20061027_02_T1
+2026-12-16 20:11:10,782 INFO landsat 2006-11: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:11:21,849 INFO skip cloudy aoi=0.65 LE07_L2SP_039030_20061112_02_T1
+2026-12-16 20:11:29,018 INFO skip cloudy aoi=0.98 LT05_L2SP_039030_20061120_02_T1
+2026-12-16 20:11:37,132 INFO skip cloudy aoi=0.91 LE07_L2SP_039030_20061128_02_T1
+2026-12-16 20:11:37,805 INFO landsat 2006-12: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:11:44,033 INFO skip zone valid=0.81 snow=0.18 cloud=0.01 LT05_L2SP_039030_20061206_02_T1
+2026-12-16 20:11:50,112 INFO skip cloudy aoi=1.00 LT05_L2SP_039030_20061222_02_T2
+2026-12-16 20:11:56,177 INFO skip cloudy aoi=1.00 LE07_L2SP_039030_20061230_02_T1
+2026-12-16 20:11:56,844 INFO landsat 2007-01: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:12:07,275 INFO skip cloudy aoi=0.86 LT05_L2SP_039030_20070107_02_T1
+2026-12-16 20:12:15,932 INFO skip cloudy aoi=1.00 LE07_L2SP_039030_20070115_02_T1
+2026-12-16 20:12:24,385 INFO skip cloudy aoi=0.85 LT05_L2SP_039030_20070123_02_T1
+2026-12-16 20:12:33,271 INFO skip cloudy aoi=0.69 LE07_L2SP_039030_20070131_02_T1
+2026-12-16 20:12:34,097 INFO landsat 2007-02: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:12:42,734 INFO skip cloudy aoi=0.77 LT05_L2SP_039030_20070208_02_T2
+2026-12-16 20:12:51,745 INFO skip zone valid=0.94 snow=0.04 cloud=0.02 LE07_L2SP_039030_20070216_02_T1
+2026-12-16 20:13:01,342 INFO skip cloudy aoi=0.78 LT05_L2SP_039030_20070224_02_T1
+2026-12-16 20:13:02,027 INFO landsat 2007-03: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:13:11,401 INFO skip cloudy aoi=0.73 LE07_L2SP_039030_20070304_02_T1
+2026-12-16 20:13:21,607 INFO skip zone valid=0.78 snow=0.10 cloud=0.12 LT05_L2SP_039030_20070312_02_T1
+2026-12-16 20:13:29,554 INFO skip cloudy aoi=0.78 LE07_L2SP_039030_20070320_02_T1
+2026-12-16 20:13:30,214 INFO landsat 2007-04: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:13:36,666 INFO landsat 2007-04-05 area=208.58 km2 second=0.54 cloud=0.03 valid=0.97 (6.5s)
+2026-12-16 20:13:45,518 INFO landsat 2007-04-13 area=209.63 km2 second=1.81 cloud=0.00 valid=1.00 (8.9s)
+2026-12-16 20:13:56,641 INFO skip cloudy aoi=0.66 LE07_L2SP_039030_20070421_02_T1
+2026-12-16 20:14:05,697 INFO skip zone valid=0.75 snow=0.00 cloud=0.25 LT05_L2SP_039030_20070429_02_T2
+2026-12-16 20:14:06,359 INFO landsat 2007-05: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:14:16,211 INFO landsat 2007-05-07 area=206.01 km2 second=0.33 cloud=0.04 valid=0.96 (9.9s)
+2026-12-16 20:14:23,836 INFO landsat 2007-05-15 area=204.95 km2 second=1.76 cloud=0.00 valid=1.00 (7.6s)
+2026-12-16 20:14:36,421 INFO skip cloudy aoi=0.46 LE07_L2SP_039030_20070523_02_T1
+2026-12-16 20:14:45,521 INFO landsat 2007-05-31 area=197.92 km2 second=1.76 cloud=0.00 valid=1.00 (9.1s)
+2026-12-16 20:14:47,157 INFO landsat 2007-06: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:14:53,887 INFO skip cloudy aoi=0.87 LE07_L2SP_039030_20070608_02_T1
+2026-12-16 20:15:06,132 INFO skip cloudy aoi=0.64 LT05_L2SP_039030_20070616_02_T1
+2026-12-16 20:15:15,915 INFO landsat 2007-06-24 area=171.40 km2 second=1.62 cloud=0.04 valid=0.96 (9.8s)
+2026-12-16 20:15:16,854 INFO landsat 2007-07: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:15:28,584 INFO landsat 2007-07-02 area=161.50 km2 second=1.75 cloud=0.00 valid=1.00 (11.7s)
+2026-12-16 20:15:38,664 INFO skip cloudy aoi=0.54 LE07_L2SP_039030_20070710_02_T1
+2026-12-16 20:15:49,542 INFO landsat 2007-07-18 area=127.95 km2 second=1.81 cloud=0.00 valid=1.00 (10.9s)
+2026-12-16 20:15:50,296 INFO landsat 2007-08: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:16:00,519 INFO landsat 2007-08-03 area=101.66 km2 second=2.07 cloud=0.00 valid=1.00 (10.2s)
+2026-12-16 20:16:10,778 INFO landsat 2007-08-11 area=86.51 km2 second=1.46 cloud=0.04 valid=0.96 (10.3s)
+2026-12-16 20:16:22,013 INFO landsat 2007-08-19 area=80.25 km2 second=1.95 cloud=0.06 valid=0.94 (11.2s)
+2026-12-16 20:16:32,050 INFO landsat 2007-08-27 area=62.49 km2 second=1.60 cloud=0.04 valid=0.96 (10.0s)
+2026-12-16 20:16:32,850 INFO landsat 2007-09: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:16:41,339 INFO landsat 2007-09-12 area=55.13 km2 second=1.81 cloud=0.04 valid=0.96 (8.5s)
+2026-12-16 20:16:51,715 INFO landsat 2007-09-20 area=59.35 km2 second=2.14 cloud=0.00 valid=1.00 (10.4s)
+2026-12-16 20:16:59,771 INFO skip cloudy aoi=0.93 LE07_L2SP_039030_20070928_02_T1
+2026-12-16 20:17:00,288 INFO landsat 2007-10: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:17:12,030 INFO landsat 2007-10-14 area=51.00 km2 second=2.97 cloud=0.05 valid=0.95 (11.7s)
+2026-12-16 20:17:12,607 INFO landsat 2007-11: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:17:22,683 INFO skip zone valid=0.82 snow=0.00 cloud=0.18 LE07_L2SP_039030_20071115_02_T1
+2026-12-16 20:17:23,386 INFO landsat 2007-12: 0 scenes (STAC, path/tile filtered)
+2026-12-16 20:17:24,030 INFO landsat 2008-01: 2 scenes (STAC, path/tile filtered)
+2026-12-16 20:17:32,891 INFO skip cloudy aoi=0.95 LE07_L2SP_039030_20080102_02_T1
+2026-12-16 20:17:40,347 INFO skip cloudy aoi=0.78 LE07_L2SP_039030_20080118_02_T1
+2026-12-16 20:17:41,005 INFO landsat 2008-02: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:17:50,962 INFO skip cloudy aoi=0.90 LT05_L2SP_039030_20080211_02_T1
+2026-12-16 20:17:59,218 INFO skip cloudy aoi=0.94 LE07_L2SP_039030_20080219_02_T1
+2026-12-16 20:18:07,907 INFO skip cloudy aoi=1.00 LT05_L2SP_039030_20080227_02_T1
+2026-12-16 20:18:08,566 INFO landsat 2008-03: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:18:18,043 INFO skip cloudy aoi=0.44 LE07_L2SP_039030_20080306_02_T1
+2026-12-16 20:18:27,351 INFO skip cloudy aoi=0.79 LT05_L2SP_039030_20080314_02_T1
+2026-12-16 20:18:35,317 INFO skip zone valid=0.95 snow=0.04 cloud=0.01 LE07_L2SP_039030_20080322_02_T1
+2026-12-16 20:18:40,573 INFO skip cloudy aoi=1.00 LT05_L2SP_039030_20080330_02_T1
+2026-12-16 20:18:41,079 INFO landsat 2008-04: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:18:51,226 INFO skip cloudy aoi=0.97 LE07_L2SP_039030_20080407_02_T1
+2026-12-16 20:18:51,890 INFO landsat 2008-05: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:19:01,961 INFO skip cloudy aoi=0.69 LT05_L2SP_039030_20080501_02_T1
+2026-12-16 20:19:10,159 INFO skip cloudy aoi=0.56 LE07_L2SP_039030_20080509_02_T1
+2026-12-16 20:19:19,777 INFO landsat 2008-05-17 area=196.06 km2 second=1.78 cloud=0.00 valid=1.00 (9.6s)
+2026-12-16 20:19:29,910 INFO landsat 2008-05-25 area=194.87 km2 second=1.44 cloud=0.06 valid=0.94 (10.1s)
+2026-12-16 20:19:31,639 INFO landsat 2008-06: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:19:41,873 INFO landsat 2008-06-02 area=191.66 km2 second=1.97 cloud=0.05 valid=0.95 (10.2s)
+2026-12-16 20:19:52,043 INFO skip zone valid=0.77 snow=0.00 cloud=0.23 LE07_L2SP_039030_20080610_02_T1
+2026-12-16 20:20:02,039 INFO landsat 2008-06-18 area=199.38 km2 second=1.73 cloud=0.00 valid=1.00 (10.0s)
+2026-12-16 20:20:12,583 INFO skip zone valid=0.93 snow=0.00 cloud=0.07 LE07_L2SP_039030_20080626_02_T1
+2026-12-16 20:20:13,493 INFO landsat 2008-07: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:20:23,540 INFO landsat 2008-07-12 area=169.93 km2 second=2.55 cloud=0.04 valid=0.96 (10.0s)
+2026-12-16 20:20:34,041 INFO landsat 2008-07-20 area=155.32 km2 second=0.57 cloud=0.06 valid=0.94 (10.5s)
+2026-12-16 20:20:43,605 INFO landsat 2008-07-28 area=144.80 km2 second=1.84 cloud=0.04 valid=0.96 (9.6s)
+2026-12-16 20:20:44,299 INFO landsat 2008-08: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:20:53,601 INFO skip cloudy aoi=0.87 LT05_L2SP_039030_20080805_02_T1
+2026-12-16 20:21:04,355 INFO skip zone valid=0.89 snow=0.00 cloud=0.11 LE07_L2SP_039030_20080813_02_T1
+2026-12-16 20:21:15,550 INFO skip zone valid=0.76 snow=0.00 cloud=0.24 LT05_L2SP_039030_20080821_02_T1
+2026-12-16 20:21:24,834 INFO landsat 2008-08-29 area=105.45 km2 second=0.66 cloud=0.03 valid=0.97 (9.3s)
+2026-12-16 20:21:25,528 INFO landsat 2008-09: 4 scenes (STAC, path/tile filtered)
+2026-12-16 20:21:36,785 INFO landsat 2008-09-06 area=97.15 km2 second=1.95 cloud=0.00 valid=1.00 (11.3s)
+2026-12-16 20:21:46,094 INFO landsat 2008-09-14 area=91.43 km2 second=1.26 cloud=0.04 valid=0.96 (9.3s)
+2026-12-16 20:21:57,461 INFO skip zone valid=0.92 snow=0.00 cloud=0.08 LT05_L2SP_039030_20080922_02_T1
+2026-12-16 20:22:14,717 INFO landsat 2008-09-30 area=87.54 km2 second=1.31 cloud=0.04 valid=0.96 (17.3s)
+2026-12-16 20:22:15,407 INFO landsat 2008-10: 3 scenes (STAC, path/tile filtered)
+2026-12-16 20:22:26,487 INFO landsat 2008-10-08 area=92.83 km2 second=1.84 cloud=0.00 valid=1.00 (11.1s)
+2026-12-16 20:22:34,274 INFO skip cloudy aoi=0.96 LE07_L2SP_039030_20081016_02_T1
+2026-12-16 20:22:43,676 INFO skip cloudy aoi=0.56 LT05_L2SP_039030_20081024_02_T1
+2026-12-16 20:22:44,358 INFO landsat 2008-11: 2 scenes (STAC, path/tile filtered)
+2026-12-16 20:22:52,956 INFO landsat 2008-11-01 area=101.95 km2 second=3.50 cloud=0.13 valid=0.87 (8.6s)
+2026-12-16 20:23:02,903 INFO landsat 2008-11-17 area=122.03 km2 second=3.77 cloud=0.07 valid=0.93 (9.9s)
+2026-12-16 20:23:03,526 INFO landsat 2008-12: 1 scenes (STAC, path/tile filtered)
+2026-12-16 20:23:11,677 INFO skip cloudy aoi=0.95 LE07_L2SP_039030_20081219_02_T1
+2026-12-16 20:23:12,245 INFO done in 1395.9s: 62 scenes, 28 monthly rows -> /home/georgiy/Documents/sputnik/data/derived/scenes_full_p5_2005_2008.csv

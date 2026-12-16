@@ -1,0 +1,26 @@
+Landsat scenes: 467 platform counts: {'landsat-5': 177, 'landsat-7': 158, 'landsat-8': 92, 'landsat-9': 40}
+USBR area range: 43.97755295929882 235.89223210723736
+
+USBR match stats (all): {'n': 90, 'bias': -9.1, 'mae': 12.13, 'rmse': 17.63, 'bias_pct': -5.6, 'corr': 0.987}
+           range  n   bias   mae  rmse  bias_pct  corr
+  USBR < 120 км² 24   4.75  4.79  7.86       5.2 0.984
+USBR 120–190 км² 30  -1.45  2.89  3.91      -1.0 0.987
+  USBR > 190 км² 36 -24.71 24.71 26.88     -11.1 0.472
+calibration: {'intercept': -34.02571977729445, 'slope': 1.2791352544708041, 'r2': 0.9741886507208963, 'corr': 0.9870099547222901}
+
+S2 vs USBR 2024: {'n': 22, 'bias': -13.04, 'mae': 14.33, 'rmse': 20.73, 'bias_pct': -7.4, 'corr': 0.982}
+S2 vs Landsat matched pairs: 9 median diff S2-LS: 0.75 mean diff: 1.03
+
+Platform effects (stage-controlled, L8 baseline):
+               term  n   coef    se  p_value  ci_low  ci_high
+platform_landsat-7 22  0.012 1.988   0.9952  -3.885    3.908
+platform_landsat-9 31  0.478 1.865   0.7975  -3.177    4.133
+     area_km2_usbr 90 -0.239 0.014   0.0000  -0.266   -0.211
+
+Sensor pairs:
+ platform_a platform_b  n_months  median_diff_km2  mean_diff_km2  sd_diff_km2  median_rel_pct  median_day_diff_b_minus_a  corr_area_diff_vs_datediff
+ landsat-5  landsat-7        48             5.31           7.99        12.81             3.9                       -8.0                       -0.33
+ landsat-7  landsat-8        26           -13.71         -14.49        18.13            -8.7                       -8.0                       -0.35
+ landsat-8  landsat-9        16             4.89           5.19        12.01             2.9                       -8.0                       -0.30
+
+wrote docs/validation.md

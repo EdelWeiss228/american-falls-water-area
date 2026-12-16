@@ -1,0 +1,4 @@
+platform_a,platform_b,n_months,median_diff_km2,mean_diff_km2,sd_diff_km2,median_rel_pct,median_day_diff_b_minus_a,corr_area_diff_vs_datediff
+landsat-5,landsat-7,48,5.31,7.99,12.81,3.9,-8.0,-0.33
+landsat-7,landsat-8,26,-13.71,-14.49,18.13,-8.7,-8.0,-0.35
+landsat-8,landsat-9,16,4.89,5.19,12.01,2.9,-8.0,-0.3

@@ -1,0 +1,49 @@
+2026-12-16 19:36:34,886 INFO site=american_falls aoi=(-112.941081, 42.733254, -112.551556, 43.090083)
+2026-12-16 19:36:34,886 INFO landsat grid: res=30m 1087x1343 bounds=(341100.6, 4732360.9, 373719.1, 4772647.0)
+2026-12-16 19:36:37,814 INFO landsat 2024-01: 2 scenes (STAC, path/tile filtered)
+2026-12-16 19:36:55,678 INFO skip cloudy 1.00 LC09_L2SP_039030_20240114_02_T1
+2026-12-16 19:37:08,381 INFO landsat 2024-01-30 area=31.89 km2 second=2.41 cloud=0.35 valid=0.65 (12.7s)
+2026-12-16 19:37:09,130 INFO landsat 2024-02: 2 scenes (STAC, path/tile filtered)
+2026-12-16 19:37:21,126 INFO skip cloudy 0.68 LC09_L2SP_039030_20240215_02_T1
+2026-12-16 19:37:35,696 INFO skip cloudy 0.41 LC08_L2SP_039030_20240223_02_T1
+2026-12-16 19:37:36,404 INFO landsat 2024-03: 3 scenes (STAC, path/tile filtered)
+2026-12-16 19:37:46,935 INFO skip cloudy 1.00 LC08_L2SP_039030_20240310_02_T1
+2026-12-16 19:37:58,986 INFO landsat 2024-03-18 area=200.51 km2 second=1.72 cloud=0.19 valid=0.81 (12.1s)
+2026-12-16 19:38:11,638 INFO skip cloudy 0.97 LC08_L2SP_039030_20240326_02_T1
+2026-12-16 19:38:12,291 INFO landsat 2024-04: 3 scenes (STAC, path/tile filtered)
+2026-12-16 19:38:24,858 INFO landsat 2024-04-03 area=204.51 km2 second=0.25 cloud=0.00 valid=1.00 (12.6s)
+2026-12-16 19:38:36,020 INFO landsat 2024-04-11 area=101.32 km2 second=78.46 cloud=0.10 valid=0.90 (11.2s)
+2026-12-16 19:38:46,712 INFO landsat 2024-04-19 area=204.24 km2 second=1.84 cloud=0.00 valid=1.00 (10.7s)
+2026-12-16 19:38:47,403 INFO landsat 2024-05: 3 scenes (STAC, path/tile filtered)
+2026-12-16 19:39:00,189 INFO skip cloudy 0.91 LC08_L2SP_039030_20240513_02_T1
+2026-12-16 19:39:11,584 INFO skip cloudy 0.40 LC09_L2SP_039030_20240521_02_T1
+2026-12-16 19:39:22,589 INFO skip cloudy 0.78 LC08_L2SP_039030_20240529_02_T1
+2026-12-16 19:39:23,298 INFO landsat 2024-06: 4 scenes (STAC, path/tile filtered)
+2026-12-16 19:39:34,194 INFO landsat 2024-06-06 area=199.89 km2 second=1.81 cloud=0.00 valid=1.00 (10.9s)
+2026-12-16 19:39:46,315 INFO skip cloudy 0.42 LC08_L2SP_039030_20240614_02_T1
+2026-12-16 19:39:58,299 INFO landsat 2024-06-22 area=198.96 km2 second=1.76 cloud=0.00 valid=1.00 (12.0s)
+2026-12-16 19:40:08,219 INFO landsat 2024-06-30 area=197.66 km2 second=1.72 cloud=0.00 valid=1.00 (9.9s)
+2026-12-16 19:40:08,841 INFO landsat 2024-07: 3 scenes (STAC, path/tile filtered)
+2026-12-16 19:40:19,494 INFO landsat 2024-07-08 area=197.68 km2 second=0.16 cloud=0.00 valid=1.00 (10.7s)
+2026-12-16 19:40:30,595 INFO landsat 2024-07-16 area=175.91 km2 second=1.68 cloud=0.04 valid=0.96 (11.1s)
+2026-12-16 19:40:40,620 INFO landsat 2024-07-24 area=173.41 km2 second=0.23 cloud=0.16 valid=0.84 (10.0s)
+2026-12-16 19:40:41,648 INFO landsat 2024-08: 4 scenes (STAC, path/tile filtered)
+2026-12-16 19:40:51,342 INFO landsat 2024-08-01 area=170.09 km2 second=0.19 cloud=0.00 valid=1.00 (9.7s)
+2026-12-16 19:41:03,086 INFO skip cloudy 0.69 LC09_L2SP_039030_20240809_02_T1
+2026-12-16 19:41:14,052 INFO landsat 2024-08-17 area=144.86 km2 second=0.21 cloud=0.00 valid=1.00 (11.0s)
+2026-12-16 19:41:25,635 INFO landsat 2024-08-25 area=133.42 km2 second=0.18 cloud=0.00 valid=1.00 (11.6s)
+2026-12-16 19:41:27,331 INFO landsat 2024-09: 4 scenes (STAC, path/tile filtered)
+2026-12-16 19:41:37,265 INFO skip cloudy 0.84 LC08_L2SP_039030_20240902_02_T1
+2026-12-16 19:41:45,701 INFO landsat 2024-09-10 area=108.08 km2 second=1.92 cloud=0.00 valid=1.00 (8.4s)
+2026-12-16 19:41:58,542 INFO skip cloudy 0.94 LC08_L2SP_039030_20240918_02_T1
+2026-12-16 19:42:11,165 INFO skip cloudy 0.54 LC09_L2SP_039030_20240926_02_T1
+2026-12-16 19:42:11,824 INFO landsat 2024-10: 3 scenes (STAC, path/tile filtered)
+2026-12-16 19:42:23,537 INFO landsat 2024-10-04 area=94.07 km2 second=1.91 cloud=0.02 valid=0.98 (11.7s)
+2026-12-16 19:42:34,363 INFO landsat 2024-10-12 area=62.30 km2 second=1.52 cloud=0.35 valid=0.65 (10.8s)
+2026-12-16 19:42:46,128 INFO landsat 2024-10-20 area=92.96 km2 second=0.76 cloud=0.00 valid=1.00 (11.8s)
+2026-12-16 19:42:46,773 INFO landsat 2024-11: 1 scenes (STAC, path/tile filtered)
+2026-12-16 19:43:00,579 INFO landsat 2024-11-29 area=135.34 km2 second=0.77 cloud=0.18 valid=0.82 (13.8s)
+2026-12-16 19:43:01,050 INFO landsat 2024-12: 2 scenes (STAC, path/tile filtered)
+2026-12-16 19:43:14,400 INFO skip cloudy 0.65 LC09_L2SP_039030_20241215_02_T1
+2026-12-16 19:43:26,867 INFO skip cloudy 0.59 LC09_L2SP_039030_20241231_02_T1
+2026-12-16 19:44:18,754 INFO done in 462.3s: 19 scenes, 9 monthly rows -> /home/georgiy/Documents/sputnik/data/derived/scenes_pilot_2024_landsat.csv

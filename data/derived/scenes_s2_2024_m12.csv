@@ -1,0 +1,2 @@
+item_id,sensor,platform,tile,wrs_path,wrs_row,datetime,cloud_cover,cloud_frac,valid_frac,water_frac,area_km2,second_km2,water_total_km2,n_components,zone_valid_frac,zone_cloud_frac,zone_snow_frac,date,month
+S2A_MSIL2A_20241210T182751_R127_T12TUN_20241210T214248,s2,Sentinel-2A,12TUN,,,2024-12-10 18:27:51.024+00:00,43.506339,0.13792112478134355,0.8620788752186564,0.11185344525781211,144.4664,0.4884,146.96800000000002,426,0.9503,0.0494,0.0003,2024-12-10 18:27:51.024,2024-12

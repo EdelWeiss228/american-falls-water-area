@@ -1,0 +1,30 @@
+seas cols ['month', 'area_km2', 'area_mean', 'area_min', 'area_max', 'n_scenes', 'cloud_frac', 'year', 'month_num', 'y_raw', 'y', 'observed', 't']
+train n 252 raw missing 55
+
+--- A. current SARIMA on compressed season series ---
+SARIMA(2,0,2)(1,1,1,7)c: OK 1.0s aic=2282.9 bic=2310.9 resid_sd=43.37 lb7_p=1.98e-44 lb14_p=2.77e-40 acf1..7=[0.59, 0.5, 0.4, 0.26, 0.17, 0.12, -0.03] acf14=0.09
+SARIMA(1,1,1)(1,1,1,7)n: OK 0.4s aic=2289.0 bic=2306.5 resid_sd=29.58 lb7_p=0.0214 lb14_p=0.000191 acf1..7=[0.03, 0.03, -0.12, -0.02, -0.08, 0.13, -0.16] acf14=0.24
+SARIMA(2,0,2)(0,1,1,7)c: OK 0.5s aic=2296.5 bic=2321.0 resid_sd=43.78 lb7_p=4.91e-42 lb14_p=5.18e-38 acf1..7=[0.58, 0.49, 0.36, 0.25, 0.17, 0.12, 0.06] acf14=0.10
+SARIMA(0,0,1)(0,1,1,7)c: OK 0.3s aic=2368.9 bic=2382.9 resid_sd=46.66 lb7_p=3.7e-59 lb14_p=1.03e-55 acf1..7=[0.64, 0.62, 0.38, 0.35, 0.19, 0.18, 0.06] acf14=0.14
+
+--- B. month dummies (Apr-Oct) + ARMA on compressed season series ---
+Dummies+ARIMA(1, 0, 0) +c: OK 0.7s aic=2342.7 bic=2374.4 resid_sd=24.37 lb7_p=0.000782 lb14_p=2.15e-05 acf1..7=[0.07, 0.01, -0.17, -0.08, -0.07, 0.17, 0.15] acf14=0.24
+Dummies+ARIMA(1, 0, 1) +c: OK 1.7s aic=2342.7 bic=2378.0 resid_sd=24.27 lb7_p=0.00659 lb14_p=0.00019 acf1..7=[0.01, 0.06, -0.14, -0.04, -0.06, 0.17, 0.14] acf14=0.24
+Dummies+ARIMA(2, 0, 1) +c: OK 1.1s aic=2346.6 bic=2385.5 resid_sd=24.36 lb7_p=0.000784 lb14_p=2.05e-05 acf1..7=[0.07, 0.01, -0.17, -0.08, -0.07, 0.17, 0.15] acf14=0.24
+Dummies+ARIMA(2, 0, 0) +c: OK 0.9s aic=2342.3 bic=2377.5 resid_sd=24.25 lb7_p=0.00972 lb14_p=0.000313 acf1..7=[-0.0, 0.06, -0.12, -0.02, -0.06, 0.17, 0.14] acf14=0.24
+Dummies+ARIMA(1, 1, 1) +c: OK 0.4s aic=2337.1 bic=2372.4 resid_sd=27.96 lb7_p=0.238 lb14_p=0.167 acf1..7=[0.05, 0.01, -0.1, -0.03, -0.02, 0.13, 0.05] acf14=0.13
+Dummies+ARIMA(0, 1, 1) +c: OK 0.1s aic=2365.0 bic=2396.7 resid_sd=29.25 lb7_p=0.0224 lb14_p=0.0146 acf1..7=[-0.01, -0.06, -0.18, -0.09, -0.08, 0.11, 0.04] acf14=0.13
+Dummies+ARIMA(2, 1, 1) +c: OK 0.3s aic=2337.1 bic=2375.9 resid_sd=27.84 lb7_p=0.464 lb14_p=0.267 acf1..7=[-0.03, 0.09, -0.06, 0.02, -0.03, 0.11, 0.01] acf14=0.12
+Dummies+ARIMA(3, 0, 1) +c: OK 2.6s aic=2345.8 bic=2388.2 resid_sd=24.23 lb7_p=0.00895 lb14_p=0.000276 acf1..7=[-0.0, 0.06, -0.12, -0.02, -0.06, 0.17, 0.14] acf14=0.24
+Dummies7+AR(1) no trend: OK 0.1s aic=2342.7 bic=2374.4 resid_sd=24.37 lb7_p=0.000784 lb14_p=2.17e-05 acf1..7=[0.07, 0.01, -0.17, -0.08, -0.07, 0.17, 0.15] acf14=0.24
+Dummies7+MA(1) no trend: OK 0.2s aic=2422.5 bic=2454.2 resid_sd=28.55 lb7_p=1.55e-27 lb14_p=1.27e-32 acf1..7=[0.31, 0.49, 0.11, 0.26, 0.11, 0.29, 0.19] acf14=0.28
+
+--- C. full calendar monthly with NaN for winter/missing, month dummies + ARIMA ---
+full n 432 observed 197 NaN 235
+cal12 Dummies+ARIMA(1, 0, 0): OK 1.4s aic=1712.8 bic=1749.4 resid_sd=18.57 lb7_p=0.0546 lb14_p=0.22 acf1..7=[0.15, -0.05, -0.1, 0.09, 0.08, 0.14, -0.01] acf14=0.00
+cal12 Dummies+ARIMA(0, 0, 1): OK 0.4s aic=1816.3 bic=1852.9 resid_sd=23.67 lb7_p=8.59e-29 lb14_p=2.02e-29 acf1..7=[0.5, 0.43, 0.27, 0.29, 0.24, 0.23, 0.19] acf14=0.02
+cal12 Dummies+ARIMA(1, 1, 0): OK 0.6s aic=1740.6 bic=1777.2 resid_sd=28.59 lb7_p=0.0221 lb14_p=0.152 acf1..7=[-0.0, -0.21, -0.15, 0.01, 0.03, 0.07, -0.09] acf14=0.01
+cal12 Dummies+ARIMA(1, 1, 1): OK 0.7s aic=1742.5 bic=1783.2 resid_sd=28.57 lb7_p=0.0232 lb14_p=0.157 acf1..7=[-0.0, -0.21, -0.15, 0.01, 0.03, 0.07, -0.09] acf14=0.01
+cal12 Dummies+ARIMA(2, 0, 1): OK 3.2s aic=1717.4 bic=1762.1 resid_sd=18.49 lb7_p=0.0365 lb14_p=0.157 acf1..7=[0.17, -0.02, -0.07, 0.1, 0.09, 0.15, 0.0] acf14=0.00
+cal12 SARIMA(1,0,1)(1,0,0,12)c: OK 0.7s aic=1779.8 bic=1800.2 resid_sd=22.00 lb7_p=0.0118 lb14_p=0.00821 acf1..7=[0.0, 0.18, -0.16, 0.03, -0.11, -0.0, -0.14] acf14=0.00
+cal12 SARIMA(0,0,1)(0,1,1,12)c: OK 0.6s aic=1850.0 bic=1866.1 resid_sd=45.58 lb7_p=5.61e-23 lb14_p=2.64e-21 acf1..7=[0.44, 0.29, 0.4, 0.17, 0.19, 0.31, 0.06] acf14=-0.12

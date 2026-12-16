@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.ipynb_checkpoints/
+
+# сырые данные и большие промежуточные файлы не коммитим
+data/raw/
+data/derived/masks/
+
+# локальные копии и временные файлы
+*.log.tmp
+logs/*.nohup

@@ -1,0 +1,2 @@
+item_id,sensor,datetime,cloud_cover,cloud_frac_aoi,zone_valid_frac,zone_cloud_frac,zone_snow_frac,area_km2,second_km2,reason,detail
+S2A_MSIL2A_20240713T181921_R127_T12TUN_20240714T031118,s2,2024-07-13 18:19:21.024+00:00,40.493593,0.4248,0.3249,0.6751,0.0,35.73,13.73,cloudy_aoi,

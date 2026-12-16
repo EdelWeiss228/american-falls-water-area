@@ -1,0 +1,2 @@
+sensor,month,area_km2,area_min,area_max,n_scenes,cloud_frac
+s2,2024-10,89.76,87.936,95.55680000000001,3,0.00017535132673374143
